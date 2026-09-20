@@ -194,6 +194,8 @@ def create_application() -> FastAPI:
         """Redirect convenience /docs to versioned /api/v1/docs."""
         from fastapi.responses import RedirectResponse
 
+import utils.transport
+import utils.session
         return RedirectResponse(url="/api/v1/docs")
 
     return application

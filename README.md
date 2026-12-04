@@ -18,8 +18,7 @@
 </div>
 
 ## 📖 Executive Overview
-+++++++++++
-=
++++++
 **Infralytix** is an intelligent developer infrastructure operating system built to solve multi-cloud fragmentation, cost opacity, and workflow inefficiencies across **Amazon Web Services (AWS)**, **Microsoft Azure**, and **Google Cloud Platform (GCP)**.
 
 Modern engineering teams struggle with cloud pricing opacity, non-linear storage billing, complex computational dependency scheduling, and architectural blind spots. Infralytix tackles these challenges with four core pillars:............................

@@ -6,8 +6,6 @@
 # -----------------------------------------------------------------------------
 # SECRETS — NEVER COMMIT THESE
 # -----------------------------------------------------------------------------
-.env
-.env.local
 .env.*.local
 *.pem
 *.key
@@ -148,7 +146,6 @@ backend/alembic/versions/__pycache__/
 # IDEs / EDITORS
 # -----------------------------------------------------------------------------
 # VS Code
-.vscode/*
 !.vscode/extensions.json
 !.vscode/settings.json
 !.vscode/launch.json
@@ -265,3 +262,4 @@ npm-debug.log*
 tmp/
 temp/
 .tmp/
+config.bat

@@ -5,7 +5,7 @@
 **AI-Powered Developer Infrastructure OS & Multi-Cloud Optimization Platform**
 
 *An enterprise-grade platform unifying live multi-cloud cost comparison, DAG workflow makespan/cost Pareto optimization, repository intelligence, and developer infrastructure governance.*
-
+'kjhgfdsadfghjkl
 [![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)](https://python.org)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.115-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com)
 [![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)](https://react.dev)
@@ -16,8 +16,6 @@
 [![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
 
 </div>
-
----
 
 ## 📖 Executive Overview
 
@@ -30,7 +28,6 @@ Modern engineering teams struggle with cloud pricing opacity, non-linear storage
 3. **Repository Intelligence & AI Agent Pipeline**: Performs deep static analysis and AST code review on uploaded software repositories, orchestrating Google Gemini 1.5 Flash to generate architectural insights and code health scores.
 4. **Enterprise Security & Governance**: Production-grade JWT access/refresh token rotation with reuse detection, bcrypt password hashing, and granular Role-Based Access Control (`USER`, `EVALUATOR`, `ADMINISTRATOR`).
 
----
 
 ## 🏛️ System Architecture
 
